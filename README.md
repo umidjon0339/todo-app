@@ -21,7 +21,7 @@ A beautiful, glassmorphic Todo application built with React and Vite. It feature
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/umidjon0339/todo-app.git](https://github.com/umidjon0339/todo-app.git)
+    git clone https://github.com/umidjon0339/todo-app.git
     cd todo-app
     ```
 
